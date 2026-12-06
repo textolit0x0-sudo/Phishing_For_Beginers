@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 580px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 8px;
+            padding: 0;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.15);
+            overflow: hidden;
+        }
+        .header {
+            background: #1a73e8;
+            padding: 24px 30px;
+            text-align: center;
+        }
+        .header h1 {
+            color: #fff;
+            font-size: 22px;
+            margin: 0;
+            font-weight: 400;
+        }
+        .content {
+            padding: 30px 32px 24px 32px;
+        }
+        .content p {
+            color: #333;
+            font-size: 15px;
+            line-height: 1.6;
+            margin: 12px 0;
+        }
+        .warning-box {
+            background: #fef7e0;
+            border-left: 4px solid #f9ab00;
+            padding: 14px 18px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        .warning-box strong {
+            color: #d93025;
+        }
+        .button {
+            display: inline-block;
+            background: #1a73e8;
+            color: #ffffff !important;
+            padding: 14px 40px;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: 600;
+            font-size: 16px;
+            margin: 18px 0 8px 0;
+            transition: background 0.2s;
+        }
+        .button:hover {
+            background: #1557b0;
+        }
+        .footer {
+            text-align: center;
+            font-size: 12px;
+            color: #999;
+            padding: 16px 32px 24px 32px;
+            border-top: 1px solid #eee;
+            background: #fafafa;
+        }
+        .footer a {
+            color: #1a73e8;
+            text-decoration: none;
+        }
+        .badge {
+            display: inline-block;
+            background: #e8f0fe;
+            color: #1a73e8;
+            font-size: 12px;
+            padding: 3px 12px;
+            border-radius: 20px;
+            margin-top: 10px;
+        }
+        .divider {
+            height: 1px;
+            background: #eee;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🔐 Безопасность аккаунта</h1>
+        </div>
+        
+        <div class="content">
+            <p>Здравствуйте, <strong>Пользователь</strong>,</p>
+            
+            <p>В целях повышения безопасности вашей учетной записи мы проводим <strong>обязательную верификацию</strong> всех корпоративных аккаунтов.</p>
+            
+            <div class="warning-box">
+                <strong>⚠️ Важное уведомление:</strong><br>
+                Если вы не подтвердите свою учетную запись в течение <strong>48 часов</strong>, доступ к корпоративным сервисам будет <strong>приостановлен</strong>.
+            </div>
+            
+            <p>Для подтверждения аккаунта необходимо:</p>
+            <ul style="color: #333; font-size: 14px; line-height: 1.8; padding-left: 20px;">
+                <li>Перейти по кнопке ниже</li>
+                <li>Ввести свои учетные данные</li>
+                <li>Подтвердить личность</li>
+            </ul>
+            
+            <div style="text-align: center;">
+                <a href="{{.URL}}" class="button">✅ Подтвердить аккаунт</a>
+            </div>
+            
+            <p style="font-size: 13px; color: #777; text-align: center; margin-top: 6px;">
+                Процесс займет не более 1 минуты
+            </p>
+            
+            <div class="divider"></div>
+            
+            <p style="font-size: 13px; color: #555; text-align: center;">
+                <span class="badge">🔒 Защищенное соединение</span>
+            </p>
+            
+            <p style="font-size: 12px; color: #999; text-align: center; margin-top: 12px;">
+                С уважением,<br>
+                <strong>Отдел информационной безопасности</strong>
+            </p>
+        </div>
+        
+        <div class="footer">
+            <p>Это автоматическое уведомление. Пожалуйста, не отвечайте на это письмо.</p>
+            <p>© 2026 Корпоративный портал</p>
+        </div>
+    </div>
+</body>
+</html>
